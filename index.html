@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5d5c6">
+  <meta name="description" content="A little garden made for Martha-Mae.">
+  <title>for martha-mae ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="welcome screen" id="welcome" aria-labelledby="welcome-title">
+      <div class="welcome-card">
+        <h1 id="welcome-title">for martha mae <span>♡</span></h1>
+        <button class="button open-button" id="open-garden">open your present ♡</button>
+      </div>
+    </section>
+
+    <section class="garden-screen screen hidden" id="garden-screen" aria-label="Interactive flower garden">
+      <header class="garden-header">
+        <p class="garden-instruction">click around to grow the garden</p>
+        <span class="flower-count" id="flower-count" aria-live="polite" aria-label="Flowers grown"></span>
+      </header>
+      <div class="garden" id="garden" aria-label="Tap the garden to grow a flower">
+        <div class="sunset" aria-hidden="true"><i></i><b></b></div>
+        <div class="far-bank" aria-hidden="true"><span>〰</span><span>〰</span><span>〰</span></div>
+        <div class="pond" aria-hidden="true">
+          <span class="pond-line line-a"></span><span class="pond-line line-b"></span><span class="pond-line line-c"></span>
+          <span class="lily-pad pad-a"></span><span class="lily-pad pad-b"></span><span class="lily-pad pad-c"></span>
+        </div>
+        <div class="near-bank" aria-hidden="true"></div>
+        <div class="garden-flowers" id="garden-flowers"></div>
+        <div class="garden-hint" id="garden-hint" aria-hidden="true">tap anywhere in the garden</div>
+      </div>
+      <footer class="garden-footer">
+        <button class="button reveal-button hidden" id="reveal-button">to finish ♡</button>
+      </footer>
+    </section>
+
+    <section class="final-screen screen hidden" id="final-screen" aria-labelledby="final-title">
+      <div class="final-garden" id="final-garden" aria-hidden="true"></div>
+      <div class="final-card">
+        <h1 id="final-title">merry christmas <span>♡</span></h1>
+        <button class="text-button" id="again-button">revisit the garden</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
